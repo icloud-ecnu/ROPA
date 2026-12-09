@@ -1,0 +1,2 @@
+# Optional C4 streaming download/preparation dependency.
+datasets==2.21.0
